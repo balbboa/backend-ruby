@@ -48,5 +48,5 @@ gem "devise", "~> 4.9"
 
 gem "devise-jwt", "~> 0.12.1"
 
-gem "rspec-rails", "~> 7.1"
+gem "rspec-rails", "~> 8.0"
 gem "jsonapi-serializer", "~> 2.2"
